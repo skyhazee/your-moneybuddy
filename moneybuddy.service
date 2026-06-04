@@ -1,0 +1,22 @@
+[Unit]
+Description=MoneyBuddy Telegram Bot
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/moneybuddy
+ExecStart=/root/moneybuddy/.venv/bin/python -m app.main
+Restart=always
+RestartSec=10
+Environment=PATH=/root/moneybuddy/.venv/bin:/usr/bin:/bin
+EnvironmentFile=/root/moneybuddy/.env
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=moneybuddy
+
+[Install]
+WantedBy=multi-user.target

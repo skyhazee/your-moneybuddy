@@ -1,0 +1,2 @@
+ALTER TABLE networth_snapshots
+ADD COLUMN IF NOT EXISTS saham_total NUMERIC(20,2) NOT NULL DEFAULT 0;

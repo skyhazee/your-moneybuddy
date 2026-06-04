@@ -1,0 +1,17 @@
+anyio==4.12.0
+certifi==2025.11.12
+charset-normalizer==3.4.4
+fpdf2==2.8.3
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+idna==3.11
+matplotlib==3.10.1
+psycopg2-binary==2.9.11
+pycryptodome==3.23.0
+python-dotenv==1.2.1
+python-dateutil==2.9.0
+python-telegram-bot[job-queue]==22.5
+pytz==2024.1
+typing_extensions==4.15.0
+urllib3==2.6.2
